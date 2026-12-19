@@ -131,7 +131,3 @@ I have not built these. The short answers are real, the projects are not.
 - **Training a model from scratch, GPU programming.** Not done.
 - **A public deployment with real users.** Not done, and the collect-failures-and-improve loop depends on it.
 - **Demographic fairness auditing.** Not possible with CUAD, which has no attributes about the people involved. What exists is performance slicing (`eval/slice_report.py`).
-
-## Questions I can answer from the code
-
-Each of these has a section with a measured answer in [INTERVIEW.md](INTERVIEW.md): design a RAG system, stop hallucinations, fine-tune versus prompt versus RAG, evaluate an LLM app, cut cost, loops, prompt injection, a semantic cache and where it fails, chunk size, observability, A/B testing, provider failure, memory, grading tool calls, rate limits and timeouts, PII, a coding agent, and walking through a system end to end.
